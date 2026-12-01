@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+body{
+    background-color: #000000;
+}
+
+/* =========================================
+   CUSTOM SCROLLBAR (Black + Gold Theme)
+   ========================================= */
+
+/* Scrollbar ki total width */
+::-webkit-scrollbar {
+  width: 10px; /* Right side vertical scrollbar ki width */
+  height: 10px; /* Bottom horizontal scrollbar ki height */
+}
+
+/* Scrollbar ka Track (background) */
+::-webkit-scrollbar-track {
+  background: #000000; /* Pure black background */
+}
+
+/* Scrollbar ka Thumb (jo move hota hai) */
+::-webkit-scrollbar-thumb {
+  background: #d6b46a; /* Aapki theme ka Gold color */
+  border-radius: 10px; /* Gol corners */
+  border: 2px solid #000000; /* Black border taake thumb alag nazar aaye */
+}
+
+/* Jab mouse scrollbar ke thumb par hover kare */
+::-webkit-scrollbar-thumb:hover {
+  background: #e4c47f; /* Thora light gold hover par */
+}
+
+/* Firefox ke liye (Firefox mein custom webkit kaam nahi karta) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d6b46a #000000;
+}
